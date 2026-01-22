@@ -1,0 +1,8 @@
+{
+  "region": "us-east-1",
+  "generated_utc": "2026-01-22T01:12:00Z",
+  "findings": 2,
+  "high": 0,
+  "medium": 1,
+  "low": 1
+}

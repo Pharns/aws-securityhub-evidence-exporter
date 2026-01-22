@@ -1,0 +1,3 @@
+FINDING_ID,SEVERITY,TITLE
+SH-001,LOW,Public S3 bucket detected
+SH-002,MEDIUM,IAM user without MFA
